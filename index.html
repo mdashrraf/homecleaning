@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>On-Demand Home Cleaning Singapore | $10/hr</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">✨ CleanNow SG</div>
+      <a class="btn btn-outline" href="#form">Book Now</a>
+    </div>
+  </header>
+
+  <!-- HERO (two-column) -->
+  <section class="hero">
+    <div class="container hero-inner">
+
+      <!-- LEFT: Copy -->
+      <div class="hero-left">
+        <div class="badge">Singapore's Simplest Cleaning Service</div>
+        <h1>Home Cleaning,<br/><span class="accent">On Your Schedule.</span></h1>
+        <p class="hero-sub">No packages. No hidden fees. Just <strong>$10/hour</strong> flat — for any cleaning service, any home.</p>
+        <div class="price-pill">
+          <span class="price-num">$10</span>
+          <span class="price-label">/ hour · All services included</span>
+        </div>
+        <div class="hero-trust">
+          <span class="trust-item">✅ Vetted Cleaners</span>
+          <span class="trust-item">🏠 Island-wide</span>
+          <span class="trust-item">🕐 Same-day Available</span>
+        </div>
+      </div>
+
+      <!-- RIGHT: Form -->
+      <div class="hero-right" id="form">
+        <div class="form-card">
+          <div class="form-card-header">
+            <h2>Get a Free Quote</h2>
+            <p>We'll reach out within <strong>10 minutes</strong>.</p>
+          </div>
+          <form id="leadForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Ahmad Rizal" required />
+              <span class="error-msg" id="nameError">Please enter your name.</span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <div class="input-prefix-wrap">
+                <span class="input-prefix">+65</span>
+                <input type="tel" id="phone" name="phone" placeholder="8123 4567" required />
+              </div>
+              <span class="error-msg" id="phoneError">Please enter a valid SG number.</span>
+            </div>
+            <div class="form-group">
+              <label for="location">Your Location</label>
+              <input type="text" id="location" name="location" placeholder="e.g. Tampines, Jurong East" required />
+              <span class="error-msg" id="locationError">Please enter your location.</span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Request a Cleaner →</button>
+            <p class="form-note">We'll contact you via WhatsApp or call.</p>
+          </form>
+          <div class="success-msg" id="successMsg">
+            <div class="success-icon">🎉</div>
+            <h3>Request Received!</h3>
+            <p>We'll WhatsApp you shortly to confirm your booking.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#fff5f5"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🕐</div>
+          <h3>On Demand</h3>
+          <p>Book same-day or schedule ahead — we work around you.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💰</div>
+          <h3>Flat $10/hr</h3>
+          <p>One simple rate. No surprises, no packages, no upsells.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏠</div>
+          <h3>All Areas in SG</h3>
+          <p>Serving all residential areas across Singapore island-wide.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✅</div>
+          <h3>Trusted Cleaners</h3>
+          <p>Vetted, experienced, and reliable cleaning professionals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">✨ CleanNow SG</div>
+      <p class="footer-text">© 2024 CleanNow SG · Island-wide cleaning at $10/hr</p>
+      <p class="footer-text">Need help? <a href="https://wa.me/6584233346" target="_blank" rel="noopener">WhatsApp us</a></p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOATING BUTTON -->
+  <a class="whatsapp-fab" href="https://wa.me/6584233346?text=Hi!%20I'm%20interested%20in%20your%20home%20cleaning%20service." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="white">
+      <path d="M16 0C7.163 0 0 7.163 0 16c0 2.822.736 5.472 2.027 7.774L0 32l8.437-2.01A15.93 15.93 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.27 13.27 0 01-6.771-1.854l-.486-.29-5.01 1.194 1.228-4.884-.316-.502A13.267 13.267 0 012.667 16C2.667 8.636 8.636 2.667 16 2.667S29.333 8.636 29.333 16 23.364 29.333 16 29.333zm7.307-9.907c-.4-.2-2.368-1.168-2.735-1.302-.367-.133-.635-.2-.902.2-.267.4-1.034 1.302-1.268 1.568-.233.267-.467.3-.867.1-.4-.2-1.688-.623-3.215-1.983-1.188-1.06-1.99-2.368-2.223-2.768-.233-.4-.025-.617.176-.816.18-.18.4-.467.6-.7.2-.233.267-.4.4-.667.133-.267.067-.5-.033-.7-.1-.2-.902-2.168-1.235-2.968-.325-.78-.657-.674-.902-.686l-.768-.013c-.267 0-.7.1-1.068.5-.367.4-1.4 1.368-1.4 3.335s1.433 3.868 1.633 4.135c.2.267 2.82 4.302 6.832 6.035.955.412 1.7.658 2.282.843.958.305 1.831.262 2.52.159.769-.115 2.368-.968 2.702-1.902.333-.933.333-1.733.233-1.902-.1-.167-.367-.267-.767-.467z"/>
+    </svg>
+    <span class="whatsapp-label">Chat with Us</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
